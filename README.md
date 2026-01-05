@@ -1,3 +1,5 @@
+![ROC-AUC Curve](roc_auc_formula.png)
+
 # phishing-url-detection-rocauc
 
 This project focuses on detecting phishing URLs using machine learning classification techniques, with model performance evaluated primarily through the **ROC-AUC** metric.
