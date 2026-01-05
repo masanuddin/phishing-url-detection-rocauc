@@ -1,4 +1,4 @@
-![ROC-AUC Curve](roc_auc_formula.png)
+![ROC-AUC Model](roc_auc_formula.png)
 
 # phishing-url-detection-rocauc
 
